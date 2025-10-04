@@ -1,0 +1,348 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash Shibu - Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" x-data="{ isOpen: false }">
+        <a href="#home" class="logo">Akash Shibu</a>
+        <button class="menu-toggle" @click="isOpen = !isOpen" @click.outside="isOpen = false">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links" :class="{ active: isOpen }">
+            <a href="#about"><li>About</li></a>
+            <a href="#projects"><li>Projects</li></a>
+            <a href="#experience"><li>Experience</li></a>
+            <a href="#tech"><li>Tech Stacks</li></a>
+            <a href="#education"><li>Education</li></a>
+            <a href="#contact"><li>Contact</li></a>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Akash Shibu</h1>
+            <p>Full Stack Developer | Python Enthusiast | Problem Solver</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="static/profile.jpg" alt="Space Photo of Akash Shibu">
+            </div>
+            <div class="about-text">
+                <h3>Hello! I'm Akash.</h3>
+                <p>I am a Junior Web Developer passionate about building full-stack web applications that deliver real-world impact. With strong foundations in Python and modern web technologies, I enjoy creating efficient, user-friendly solutions that solve practical problems.</p>
+                <p>My journey in software development began with a fascination for how things work behind the scenes. I love solving complex problems and turning ideas into functional products that make a difference.</p>
+                <p>When I'm not coding, you can find me exploring new technologies, or working on personal projects to expand my skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="static/medicare_home.png" alt="E-commerce Platform">
+                </div>
+                <div class="project-info">
+                    <h3>MediCare – Online Healthcare Management System</h3>
+                    <p>A complete healthcare platform for seamless patient–doctor interaction, featuring appointment booking, medical records, billing, and an intuitive admin dashboard.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Stripe API</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/a-kash-2003/MadiCare"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://akash0184.pythonanywhere.com/"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="static/SnapNest_HomePage.png" alt="Task Management App">
+                </div>
+                <div class="project-info">
+                    <h3>SnapNest – Interactive Social Media Web App</h3>
+                    <p>An engaging image-sharing platform with real-time likes, comments, and replying, offering personalized dashboards and a smooth social experience.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">Alphine.js</span>
+                        <span class="tech-tag">HTMX</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/a-kash-2003/SnapNest"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="static/elearning_home.png" alt="Data Visualization Dashboard">
+                </div>
+                <div class="project-info">
+                    <h3>E-Learning Platform Management System</h3>
+                    <p>A comprehensive system for managing courses, trainers, and students, enabling secure enrollment, video learning, and efficient course management.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Stripe API</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/a-kash-2003/E-Learning"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="experience-timeline">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content right">
+                    <div class="timeline-date">April 2025 - Present</div>
+                    <div class="timeline-position">Python Full Stack Intern</div>
+                    <div class="timeline-company">Inmakes Infotech Pvt. Ltd.</div>
+                    <div class="timeline-description">
+                        Developed and maintained Django-based web applications for educational platforms. 
+                        Created and integrated user registration, course handling, and payment workflows using Stripe. 
+                        Collaborated with senior developers to enhance project features and improve deployment efficiency. 
+                        Practiced version control using Git and deployed updates consistently via GitHub.
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content left">
+                    <div class="timeline-date">May – July 2024</div>
+                    <div class="timeline-position">Web Developer Intern</div>
+                    <div class="timeline-company">Kalp Solutions</div>
+                    <div class="timeline-description">
+                        Contributed to frontend and backend development of responsive websites. 
+                        Worked with senior developers to implement features and optimize web performance. 
+                        Improved UI/UX consistency and helped resolve bugs across platforms.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Tech Stacks Section -->
+    <section class="section" id="tech">
+        <h2 class="section-title">Tech Stacks</h2>
+        <div class="tech-stacks">
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fab fa-python"></i></div>
+                <div class="tech-name">Python</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-server"></i></div>
+                <div class="tech-name">Django</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fab fa-html5"></i></div>
+                <div class="tech-name">HTML</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-wind"></i></div>
+                <div class="tech-name">Tailwind CSS</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-code-branch"></i></div>
+                <div class="tech-name">REST api</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fab fa-react"></i></div>
+                <div class="tech-name">React</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-database"></i></div>
+                <div class="tech-name">Database</div>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fab fa-git-alt"></i></div>
+                <div class="tech-name">Git & GitHub</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="education-list">
+            <div class="education-item">
+                <div class="education-year">2021 – 2024</div>
+                <div class="education-degree">Bachelor of Computer Applications</div>
+                <div class="education-institution">Koshys Group of Management Studies, Bangalore</div>
+                <div class="education-details">
+                    <p>CGPA: 7.65</p>
+                </div>
+            </div>
+
+            <div class="education-item">
+                <div class="education-year">2019 – 2021</div>
+                <div class="education-degree">Higher Secondary</div>
+                <div class="education-institution">Our Lady of Mercy School, Kerala</div>
+                <div class="education-details">
+                    <p>Percentage: 70%</p>
+                </div>
+            </div>
+
+            <div class="education-item">
+                <div class="education-year">2018 – 2019</div>
+                <div class="education-degree">SSLC</div>
+                <div class="education-institution">R P M High School, Kerala</div>
+                <div class="education-details">
+                    <p>Percentage: 84%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm" name="contact" method="POST" data-netlify="true">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p>akashshibu357@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Phone</h3>
+                        <p>+91 85898 36136</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Location</h3>
+                        <p>Kochi, Kerala</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://github.com/a-kash-2003" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/akash-shibu-95b2ba226/" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/akash._.shibu?utm_source=ig_web_button_share_sheet&igsh=MWluZjBqYzVlMzJtbw==" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="copyright">
+            © 2025 Akash Shibu. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+
+        // Intersection Observer for Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        // Apply animations to sections
+        document.querySelectorAll('.section, .project-card, .timeline-item, .tech-item, .education-item, .contact-item').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(30px)";
+            el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
